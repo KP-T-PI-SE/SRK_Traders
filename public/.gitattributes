@@ -1,2 +1,5 @@
 # AgentPlat packages this default favicon directly from source without LFS hydration.
 favicon.png -filter -diff -merge -text
+
+# Keep spice images directly in Git so static hosts serve them without Git LFS.
+spices/*.webp -filter -diff -merge -text
