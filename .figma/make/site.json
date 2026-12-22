@@ -1,0 +1,14 @@
+{
+  "title": "SRK Traders — Pure Indian Spices",
+  "description": "Shop farm-fresh Indian spices, manage your cart and wishlist, place and track orders, and access delivery support or wholesale enquiries.",
+  "robots": {
+    "index": false
+  },
+  "openGraph": {
+    "image": "/spices/hero.webp"
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

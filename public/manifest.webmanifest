@@ -1,0 +1,25 @@
+{
+  "name": "SRK Traders — Pure Spices",
+  "short_name": "SRK Traders",
+  "description": "Shop farm-fresh Indian spices, masalas, and whole spices. Order easily with fast delivery.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#fbf6ea",
+  "theme_color": "#6b1220",
+  "icons": [
+    {
+      "src": "./favicon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./favicon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
